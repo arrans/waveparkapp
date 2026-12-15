@@ -84,15 +84,16 @@ export function Layout({ children }: { children: ReactNode }) {
 
   return (
     <div className="min-h-[100dvh] flex flex-col bg-background">
-      <header className="sticky top-0 z-30 w-full border-b bg-primary text-primary-foreground shadow-sm">
+      <header className="sticky top-0 z-30 w-full border-b bg-[#214243] text-primary-foreground shadow-sm">
         <div className="container mx-auto px-4 h-16 flex items-center justify-between">
           <div className="flex items-center gap-4">
             <div className="flex items-center gap-2">
               <div className="w-8 h-8 rounded bg-accent text-accent-foreground flex items-center justify-center shadow-inner">
                 <Waves className="w-5 h-5" />
               </div>
-              <div className="font-heading font-bold text-lg tracking-wide hidden sm:block">
-                WAVEPARK OPS
+              <div className="font-heading font-bold text-lg tracking-wide">
+                <span className="hidden sm:inline">WAVEPARK OPS </span>
+                <span>MELBOURNE</span>
               </div>
             </div>
 
