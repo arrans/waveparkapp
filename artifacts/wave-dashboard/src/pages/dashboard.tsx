@@ -131,7 +131,6 @@ export default function Dashboard() {
       {/* Header & Controls */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl sm:text-3xl font-bold font-heading text-foreground">Occupancy UrbnSurf Melbourne</h1>
           <p className="text-muted-foreground">Monitor real-time session capacity.</p>
         </div>
         <div className="flex flex-col sm:flex-row items-center gap-3 w-full sm:w-auto">
